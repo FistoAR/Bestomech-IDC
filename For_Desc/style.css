@@ -4,6 +4,10 @@
     font-family: "Prompt", sans-serif;
 }
 
+@font-face {
+  font-family: 'Fieldwork Geo Fat';
+  src: url('../global assets/font/fonnts.com-Fieldwork-Geo-Regular.otf') format('opentype');
+}
 
 .home-img-container {
     position: absolute;
@@ -507,33 +511,33 @@
 
 .page .midsec {
     height: 86%;
+    overflow: hidden;
 }
 
 .page .topsec img,
 .page .bottomsec img {
-    width: 95%;
+    width: 94%;
 }
 
 /******************************************************************************** page 1  ****************************************************/
 
 .timing-pulley-top{
-    height: 35%;
+    height: 33%;
     display: flex;
     justify-content: space-around;
     align-items: center;
     background-color: #0C4280;
-    /* margin-top: 5%; */
 }
 
 .timing-pulley-top img:first-child{
-    width: 35%;
+    width: 32%;
 }   
 .timing-pulley-top img:last-child{
    width: 50%;
 }
 
 .timing-pulley-bottom{
-    height: 60%;
+    height:67%;
     display: flex;
 }
 
@@ -543,7 +547,68 @@
     padding: 0 3%;
 }
 
+.pulley-left img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
 .timing-pulley-bottom .pulley-right{
     height: 100%;
     width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding-right:2%;
 }
+
+.pulley-right img:first-child{
+    height: 50%;
+}
+
+.pulley-right img:nth-child(2){
+   width: 100%;
+}
+
+
+/******************************************************************************** pulley tables  ****************************************************/
+
+
+.title{
+    height: 3%;
+    width: 87%;
+    text-align: left; 
+    font-weight: 500 ;
+    font-family: 'Fieldwork Geo Fat', sans-serif;
+    font-size: 0.95vw;
+}
+
+.table{
+    height: 81%;
+    max-height: 81%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 87%;
+}
+
+.table img{
+    height: 100%;
+    width: auto;
+}
+
+.imges{
+    height: 14%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 87%;
+}
+
+.imges img {
+    height: 100%;          
+    width: auto;          
+    object-fit: contain;  
+    flex-shrink: 0;      
+}  
