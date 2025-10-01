@@ -588,7 +588,7 @@
     height: 81%;
     max-height: 81%;
     display: flex;
-    justify-content: left;
+    justify-content: center;
     align-items: center;
     width: 87%;
 }
